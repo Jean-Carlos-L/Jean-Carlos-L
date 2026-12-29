@@ -3,7 +3,7 @@
 <img src="./banner.svg" width="100%" alt="Jean Carlos Lerma, Cloud, DevOps and Full-Stack">
  
 <a href="mailto:jean.lerma.dev@gmail.com"><img src="./email.svg" width="280" alt="Email me"></a>
-<a href="https://linkedin.com/in/TU_USUARIO"><img src="./linkedin.svg" width="280" alt="LinkedIn"></a>
+<a href="https://linkedin.com/in/jean-carlos-lerma-rojas"><img src="./linkedin.svg" width="280" alt="LinkedIn"></a>
  
 ![AWS](https://img.shields.io/badge/AWS_Certified-Cloud_Practitioner-FF9900?style=for-the-badge)
  
