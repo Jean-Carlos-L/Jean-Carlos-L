@@ -2,8 +2,9 @@
  
 <img src="./banner.svg" width="100%" alt="Jean Carlos Lerma, Cloud, DevOps and Full-Stack">
  
-[![Correo](https://img.shields.io/badge/Correo-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jean.lerma.dev@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/TU_USUARIO)
+<a href="mailto:jean.lerma.dev@gmail.com"><img src="./email.svg" width="280" alt="Email me"></a>
+<a href="https://linkedin.com/in/TU_USUARIO"><img src="./linkedin.svg" width="280" alt="LinkedIn"></a>
+ 
 ![AWS](https://img.shields.io/badge/AWS_Certified-Cloud_Practitioner-FF9900?style=for-the-badge)
  
 </div>
@@ -32,25 +33,7 @@ status: Open to work
  
 ## 🧰 Tech Stack
  
-<div align="center">
- 
-**Cloud & DevOps**
- 
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,git" alt="Cloud & DevOps: aws,docker,kubernetes,git">
- 
-**Backend**
- 
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,laravel,php,python" alt="Backend: nodejs,nestjs,express,laravel,php,python">
- 
-**Frontend**
- 
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind" alt="Frontend: react,nextjs,ts,js,tailwind">
- 
-**Data & Testing**
- 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,jest" alt="Data & Testing: postgres,mysql,mongodb,redis,jest">
- 
-</div>
+<p align="center"><img src="./stack.svg" width="80%" alt="Tech stack snowflake: AWS, Lambda, CDK, EC2, Python, Node.js, NestJS, Express, TypeScript, PostgreSQL, MongoDB, Redis, DynamoDB, Laravel, PHP, MySQL, RDS, React, Next.js, Tailwind, JavaScript, Docker, Kubernetes, Git, Jest"></p>
  
 ## 🚀 Projects
  
